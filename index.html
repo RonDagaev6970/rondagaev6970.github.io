@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ron Dagaev | Web Development &amp; Growth</title>
+<meta name="description" content="Explore Ron Dagaev’s WordPress redesign for Experton Lasers, a proposed booking experiment, and web projects in self-hosting and embedded systems.">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+<nav class="wrap" aria-label="Main">
+<a class="logo" href="#top" aria-label="Ron Dagaev home">RD<span>.</span></a>
+<a href="#work">Work</a><a href="#growth">Growth test</a><a href="#about">About</a>
+<a href="https://www.linkedin.com/in/ron-dagaev-51030517b/" class="social" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span>LinkedIn</a>
+</nav>
+</header>
+<main class="wrap">
+<section class="intro" aria-labelledby="name">
+<div>
+<div class="tag"><i></i> Web development &amp; growth</div>
+<h1 id="name">Ron Dagaev<span>.</span></h1>
+<p>I build and maintain WordPress sites that help people find the right service and book it with confidence.</p>
+<div class="actions"><a class="button" href="#work">View my work</a><a class="under" href="#growth">See my growth test</a></div>
+</div>
+<div class="art" aria-hidden="true"><img src="form.svg" width="640" height="490" alt=""></div>
+</section>
+<section id="work">
+<h2>Selected work<span>.</span></h2>
+<article class="feature">
+<a class="preview" href="https://experton.ca/services/" target="_blank" rel="noopener noreferrer" aria-label="Visit Experton Lasers’ live services page">
+<div class="browser" aria-hidden="true">
+<div class="bar"><b></b><b></b><b></b><small>experton.ca</small></div>
+<div class="site"><strong>EXPERTON<small>LASERS</small></strong>Home &emsp; Services &emsp; Brands We Service &emsp; About Us &emsp; Blog &emsp; Contact Us <em>Call us</em></div>
+<div class="screen">
+<small>EXPERTON LASERS · NORTH YORK</small>
+<strong>Laser &amp; Aesthetic<br>Equipment Repair Services</strong>
+<div class="lines"></div>
+<em>Get a Free Quote</em> <u>Book an Appointment</u>
+</div>
+<div class="mini">How We Help</div>
+</div>
+</a>
+<div class="detail">
+<div class="tag">WordPress redesign</div>
+<h3>Experton Lasers</h3>
+<p>When a clinic’s laser breaks down, the first question is usually &ldquo;Can you fix this model?&rdquo;</p>
+<p>I redesigned Experton’s site for desktop and mobile, organizing repair services, contact details and booking options around that question. I also built a custom WordPress plugin and manage hosting, updates and troubleshooting.</p>
+<a class="under" href="https://experton.ca/services/" target="_blank" rel="noopener noreferrer">Visit live website</a>
+</div>
+</article>
+<div class="more">
+<article><svg aria-hidden="true" viewBox="0 0 40 40"><rect x="3" y="5" width="34" height="12" rx="3"/><rect x="3" y="23" width="34" height="12" rx="3"/><path d="M8 11h4M8 29h4M28 11h3M28 29h3"/></svg>
+<h3>Self-hosted game server</h3><p>I built a custom web front end for my public Minecraft server. I manage the domain, DNS and HTTPS certificates, and troubleshoot network issues when players can’t connect.</p></article>
+<article><svg aria-hidden="true" viewBox="0 0 40 40"><rect x="3" y="4" width="34" height="26" rx="3"/><path d="M14 36h12M20 30v6M8 18h6l3-8 5 14 3-6h7"/></svg>
+<h3>Temperature monitor</h3><p>I wrote C code to read a temperature sensor on a Raspberry Pi and built a Flask interface so anyone on the local network could check live readings in a browser.</p></article>
+</div>
+</section>
+<section id="growth">
+<div class="tag"><i></i> Proposed A/B test</div>
+<h2>Making the booking choice clearer<span>.</span></h2>
+<p class="lead">A clinic comparing repair costs needs a quote. One ready to schedule needs an appointment. Would a short explanation above each option help more people complete the right request?</p>
+<div class="experiment">
+<div class="panel">
+<div class="switch" role="group" aria-label="Compare service page examples">
+<button type="button" aria-pressed="true" data-show="original">A · Current labels</button><button type="button" aria-pressed="false" data-show="proposal">B · Proposed copy</button>
+</div>
+<div class="sample" aria-live="polite">
+<div id="original"><div><b>Get a Free Quote</b></div><div><b>Book an Appointment</b></div></div>
+<div id="proposal" hidden><div>Need a repair estimate?<b>Get a Free Quote</b></div><div>Ready to schedule service?<b>Book an Appointment</b></div></div>
+</div>
+</div>
+<div class="plan"><h3>How I’d measure it</h3>
+<p>I’d randomly assign each visitor to one version and track three events per visitor — viewing the services page, starting a form and submitting a request successfully.</p>
+<p>I’d compare the percentage of visitors who complete a request in each group, then check bookings and quotes separately. If quotes rise but confirmed bookings fall, I’d investigate before rolling out the change.</p>
+</div></div>
+</section>
+<section id="about">
+<h2>About me<span>.</span></h2>
+<div><p class="lead">Before I built websites for repair customers, I helped them across the counter.</p>
+<p>At Repair Medics, I diagnosed four to eight devices a day and explained the options to their owners. That experience shapes how I write for the web. I start with the question a customer would ask me in person.</p>
+<p>I graduated from Humber College’s Computer Engineering Technology co-op program in April 2026. I work in English and Russian.</p>
+<a class="button" href="https://www.linkedin.com/in/ron-dagaev-51030517b/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div>
+</section>
+</main>
+<footer class="wrap"><span>© Ron Dagaev</span><a href="#top">Back to top</a></footer>
+<script>
+const buttons=document.querySelectorAll('[data-show]');
+for(const button of buttons) button.addEventListener('click',()=>{
+ for(const option of buttons){
+  const active=button===option;
+  option.setAttribute('aria-pressed',String(active));
+  document.getElementById(option.dataset.show).hidden=!active;
+ }
+});
+</script>
+</body>
+</html>
+
